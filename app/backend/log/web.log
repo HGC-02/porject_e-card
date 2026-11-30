@@ -1,1 +1,134 @@
 
+/workspaces/porject_e-card/app/furntend
+ * Serving Flask app '/workspaces/porject_e-card/app/furntend'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+/workspaces/porject_e-card/app/furntend
+ * Debugger is active!
+ * Debugger PIN: 946-670-812
+/workspaces/porject_e-card/app/furntend
+
+127.0.0.1 - - [30/Nov/2026 02:03:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 02:03:13] "GET /index.css HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 02:03:13] "GET /index.js HTTP/1.1" 200 -
+0
+127.0.0.1 - - [30/Nov/2026 02:03:14] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 02:03:14] "GET /qr HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/workspaces/porject_e-card/app/backend/web.py", line 65, in qr
+    print(data[int(index)])
+          ~~~~^^^^^^^^^^^^
+IndexError: list index out of range
+
+-
+127.0.0.1 - - [30/Nov/2026 02:03:15] "POST /rec HTTP/1.1" 200 -
+
+-
+127.0.0.1 - - [30/Nov/2026 02:03:15] "POST /rec HTTP/1.1" 200 -
+0
+127.0.0.1 - - [30/Nov/2026 02:03:15] "GET /qr HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/workspaces/porject_e-card/app/backend/web.py", line 65, in qr
+    print(data[int(index)])
+          ~~~~^^^^^^^^^^^^
+IndexError: list index out of range
+0
+127.0.0.1 - - [30/Nov/2026 02:03:15] "GET /qr HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/workspaces/porject_e-card/app/backend/web.py", line 65, in qr
+    print(data[int(index)])
+          ~~~~^^^^^^^^^^^^
+IndexError: list index out of range
+
++
+127.0.0.1 - - [30/Nov/2026 02:03:15] "POST /rec HTTP/1.1" 200 -
+0
+127.0.0.1 - - [30/Nov/2026 02:03:15] "GET /qr HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/workspaces/porject_e-card/app/backend/web.py", line 65, in qr
+    print(data[int(index)])
+          ~~~~^^^^^^^^^^^^
+IndexError: list index out of range
+0
+127.0.0.1 - - [30/Nov/2026 02:03:15] "GET /qr HTTP/1.1" 500 -
+
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/codespace/.python/current/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/workspaces/porject_e-card/app/backend/web.py", line 65, in qr
+    print(data[int(index)])
+          ~~~~^^^^^^^^^^^^
+IndexError: list index out of range
++
+127.0.0.1 - - [30/Nov/2026 02:03:15] "POST /rec HTTP/1.1" 200 -
