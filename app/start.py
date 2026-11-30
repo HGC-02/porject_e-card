@@ -21,6 +21,7 @@ else:
 shutil.copytree(scr, qr, dirs_exist_ok=True)
 with open(ud/"qr.json","r") as f:
     x=f.read()
+    print(x)
 with open(current_dir/"backend/qr.json","w") as f:
     if x:
         f.write(x)
