@@ -1,22 +1,27 @@
 from flask import Flask, send_from_directory, request, jsonify
 from pathlib import Path
 import json
+import shutil
 current_dir = Path(__file__).resolve().parent
 filepath = current_dir.parent / "furntend"
 print(filepath)
 app = Flask(str(filepath), static_folder=str(filepath), static_url_path="") #""= lochost
+
 
     
 #@app
 @app.route('/')#call func when user access 
 def index():
     print(app.static_folder)
+    
     return send_from_directory(app.static_folder, 'index.html')
     
 @app.route('/rec', methods=['POST'])
 def rec():
+    
     with open((current_dir/"qr.json"),"r") as f:
         qr=json.load(f)
+        
     data = request.get_json()
     if not data:
         return jsonify({"error": "No data provided"}), 400
@@ -42,8 +47,7 @@ def qr():
         data=json.load(f)
     with open((current_dir/"now_index.txt"),"r") as f:
         index=f.read()
-        print(index)
-        print(data[int(index)])
+
     return data[int(index)]
 
 
