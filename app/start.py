@@ -16,7 +16,9 @@ if qr.is_dir() and qr.iterdir():
     for i in qr.iterdir():
         if i.is_file() or i.is_symlink():
             i.unlink
+    Path(ud/"qr").mkdir(parents=True,exist_ok=True)
 else:
+    Path(ud/"qr").mkdir(parents=True,exist_ok=True)
     Path(qr).mkdir(parents=True, exist_ok=True)
 shutil.copytree(scr, qr, dirs_exist_ok=True)
 with open(ud/"qr.json","r") as f:
