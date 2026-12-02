@@ -1,6 +1,6 @@
 #cheaking file no missing
 echo "are you using a mobile device type 'y' if yes"
-read x
+read -r x
 if [ x -eq 'y' ]; then
     pkg update && pkg upgrade
     pkg install python-pillow
